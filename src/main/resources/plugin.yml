@@ -16,3 +16,7 @@ commands:
     usage: /<command> message
     aliases:
       - r
+  socialspy:
+    description: Toggle social spy mode
+    usage: /<command>
+    permission: msgplugin.socialspy

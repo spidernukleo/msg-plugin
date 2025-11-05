@@ -50,6 +50,7 @@ public class MsgCommand implements CommandExecutor {
                         mandato=mandato.replace("%target%", target.getName());
                         target.sendMessage(colora(ricevuto)+message);
                         player.sendMessage(colora(mandato)+message);
+                        plugin.notifySocialSpy(player, target, message);
                         FileConfiguration playerConfig = YamlConfiguration.loadConfiguration(playerFile);
                         String uuidmandato=player.getUniqueId().toString();
                         String uuidricevuto=target.getUniqueId().toString();
