@@ -5,6 +5,11 @@ messaggi:
     player-not-found: "&cGiocatore a cui vuoi scrivere non trovato"
     no-reply: "&cNon hai nessuno a cui risponde"
     not-online: "&cGiocatore a cui rispondere non online"
+    no-perm: "&cNon hai il permesso per usare questo comando"
   core:
     ricevuto: "(%player% -> %target%)"
     mandato: "(%player% -> %target%)"
+  spy:
+    enabled: "&aHai abilitato il social spy"
+    disabled: "&cHai disabilitato il social spy"
+    format: "&7[Spy] %player% -> %target%: %message%"
